@@ -1,0 +1,20 @@
+<!doctype html><html lang="sr-Latn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kalkulator za malinjak | INSA KMA</title><style>body{font:18px/1.5 system-ui;color:#183e32;max-width:38rem;margin:3rem auto;padding:0 1rem}label{display:block;margin:1rem 0}input,select,button{display:block;font:inherit;padding:.5rem;max-width:100%;box-sizing:border-box}button{background:#285641;color:white;border:0;border-radius:.4rem}output{display:block;background:#eef5ef;padding:1rem;margin-top:1rem}</style>
+<h1>Kalkulator za moj malinjak</h1><p>Unesite površinu koju stvarno sadite i cenu jedne sadnice sa ponude. Početne vrednosti su primer.</p>
+<form id="calc"><label>Površina zasada u arima<input name="area" type="number" step="any" min="0.0001" value="20" required></label><label>Kako gajite malinu?<select name="crop"><option value="double">Dvorodna sorta u zemlji</option><option value="single">Jednorodna sorta u zemlji</option><option value="pots">Gajenje u saksijama ili vrećama</option></select></label><label>Broj sadnica<input name="plants" type="number" min="1" step="1" value="1500" required></label><label>Cena po sadnici bez PDV-a (RSD)<input name="price" type="number" min="0.01" step="0.01" value="250" required></label><button>Proverite moj zasad</button><output id="result" aria-live="polite"></output></form>
+<p>Obračun za kupovinu u Srbiji prema prilogu 2 pravilnika (121/25). Osnovica je deo troška na koji se primenjuje odobreni procenat. Procena isplate zahteva potvrđenu stopu za mesto ulaganja i konkretan poziv. Ostali uslovi i limiti proveravaju se zasebno.</p>
+<script>
+const form=document.querySelector('form'), result=document.querySelector('output');
+const types={double:[6500,240],single:[10000,210],pots:[10000,500]};
+function calculate(){
+ const f=form.elements, area=f.area.valueAsNumber, plants=f.plants.valueAsNumber;
+ const [density,cap]=types[f.crop.value];
+ if(!form.checkValidity()){result.textContent='Popunite sva polja ispravnim vrednostima.';return}
+ if(area<10||area>500){result.textContent='Površina je izvan raspona od 10 do 500 ari za jedan zasad.';return}
+ const min=Math.ceil(area*density/100), max=Math.floor(area*25000/100);
+ const range='Za ovu površinu i sistem propisani raspon je '+min+'–'+max+' sadnica. ';
+ if(plants<min||plants>max){result.textContent=range+'Uneti broj je izvan raspona.';return}
+ const unit=Math.min(f.price.valueAsNumber,cap);
+ result.textContent=range+'Broj sadnica odgovara rasponu. Moguća osnovica: '+plants+' × '+unit+' = '+(plants*unit).toLocaleString('sr-Latn-RS',{maximumFractionDigits:2})+' RSD bez PDV-a.';
+}
+form.addEventListener('input',calculate);form.onsubmit=e=>{e.preventDefault();calculate()};calculate();
+</script></html>

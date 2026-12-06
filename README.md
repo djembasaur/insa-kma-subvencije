@@ -4,6 +4,27 @@ Planirate prvi malinjak? Za novi zasad možete tražiti da vam država vrati deo
 
 **Status nacionalnog poziva · Provereno 6. decembra 2026.** U zvaničnim objavama Uprave za agrarna plaćanja nismo pronašli otvoren poziv za ovu meru. Uslovi iz pravilnika služe za planiranje, a podnošenje zahteva moguće je u roku koji odredi javni poziv. Ako kupujete sadnice sada, proverite koji će datumi kupovine, plaćanja i sadnje biti prihvatljivi pre nego što subvenciju uključite u budžet. [Najnovije objave Uprave za agrarna plaćanja](https://uap.gov.rs/)
 
+## Ako kupujem danas, mogu li da računam na povraćaj?
+
+**Kupovina 6. decembra 2026. je izvan posebnog perioda ulaganja iz prelaznog pravila za 2026.** Za novu kupovinu planirajte pun trošak dok naredni poziv ne potvrdi prihvatljive datume.
+
+| Šta proveravam | Posebno pravilo za 2026. za novi malinjak |
+|---|---|
+| Kada je ulaganje u potpunosti realizovano? | Od 1. januara 2024. do 31. decembra 2025. Poseban rok za naslon koji se postavlja kasnije bio je 30. jun 2026. |
+| Kada je malinjak podignut? | Od 1. oktobra 2024. do 30. juna 2025. |
+| Kada se podnosi zahtev? | Rok određuje javni poziv. Pri proveri 6. decembra 2026. nismo pronašli otvoren nacionalni poziv za ovu meru. |
+
+[Član 11 izmena Pravilnika](https://uap.gov.rs/wp-content/uploads/2023/07/PRAVILNIK-o-izmenama-i-dopunama-Pravilnika-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodn.pdf)
+
+## Izračunajte osnovicu i pripremite dokumenta
+
+[Kalkulator za moj malinjak](kalkulator.html) · [Kontrolna lista za štampu (PDF, jedna strana)](lista.pdf)
+
+Za kalkulator na GitHub-u otvorite fajl, izaberite **Download raw file**, pa otvorite preuzeti HTML u pregledaču. Unesite površinu, sistem sadnje, broj sadnica i cenu bez PDV-a. Rezultat pokazuje propisani raspon i moguću osnovicu kada količina odgovara. Isplata zavisi od uslova poziva.
+
+[Pozovite INSA KMA za dokumentaciju · 064 8648 522](tel:+381648648522)
+
+
 ## Odakle da krenem?
 
 | Moja situacija | Moj prvi korak |
@@ -158,6 +179,19 @@ Godina na računu sama po sebi ne rešava pitanje. Opšte pravilo predviđa potp
 ### Da li mogu da koristim opštinski, pokrajinski ili IPARD konkurs?
 
 Svaki program objavljuje sopstvene uslove, dokumentaciju i pravila o početku ulaganja. Proverite zvanične objave opštine, pokrajine ako je primenljivo, ili IPARD poziv. Trošak istih sadnica nemojte prijavljivati paralelno u dva postupka. Podsticaj za proizvodnju sadnog materijala namenjen je proizvođačima koji ispunjavaju uslove te posebne mere. [IPARD III javni pozivi](https://uap.gov.rs/javni-pozivi-ipard-iii/)
+
+## Imam manji ili postojeći malinjak. Gde još da proverim?
+
+Ako sadite na 8 ari ili popunjavate postojeći zasad, potražite program koji izričito prihvata vašu površinu i vrstu ulaganja. Pre naručivanja pitajte: „Imam ___ ari u opštini ___. Planiram ___ sadnica za novi/postojeći zasad. Da li smem da kupim sadnice pre prijave i od kog datuma prihvatate račune?“
+
+| Gde tražiti | Područje | Šta potražiti u objavi |
+|---|---|---|
+| Zvanični sajt svoje opštine ili grada, na primer [Opština Arilje](https://arilje.org.rs/) | Opština ili grad iz poziva | U rubrici konkursa ili poljoprivrede pronađite javni poziv, rok, minimalnu površinu i uslov za mesto gazdinstva ili parcele. |
+| [Pokrajinski sekretarijat za poljoprivredu](https://psp.vojvodina.gov.rs/) | AP Vojvodina | U konkursima proverite područje ulaganja, vrstu opreme ili sadnog materijala i da li su malinari prihvatljivi korisnici. |
+| [Uprava za agrarna plaćanja – IPARD III](https://uap.gov.rs/javni-pozivi-ipard-iii/) | Srbija, prema obuhvatu konkretnog poziva | Za veće ulaganje proverite obim projekta, uslove odobrenja i kada smete početi sa kupovinom. |
+
+**Pregled izvora, 6. decembar 2026.** Za navedene lokalne i pokrajinske mere otvoren poziv za kupovinu sadnica maline nije potvrđen. Za istu investiciju proverite zabranu dvostrukog finansiranja pre prijave.
+
 
 ## Upit za ponudu sadnica maline
 
