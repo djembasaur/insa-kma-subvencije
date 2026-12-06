@@ -18,7 +18,9 @@ Planirate prvi malinjak? Za novi zasad možete tražiti da vam država vrati deo
 
 ## Izračunajte osnovicu i pripremite dokumenta
 
-[Kalkulator za moj malinjak](kalkulator.html) · [Kontrolna lista za štampu (PDF, jedna strana)](lista.pdf)
+[Kalkulator za moj malinjak](kalkulator.html) · [Zatražite kontrolnu listu za štampu](https://www.insakma.com/kontakt/)
+
+U poruci napišite „Kontrolna lista za sadnice maline“ i navedite e-mail adresu na koju želite da dobijete PDF.
 
 Za kalkulator na GitHub-u otvorite fajl, izaberite **Download raw file**, pa otvorite preuzeti HTML u pregledaču. Unesite površinu, sistem sadnje, broj sadnica i cenu bez PDV-a. Rezultat pokazuje propisani raspon i moguću osnovicu kada količina odgovara. Isplata zavisi od uslova poziva.
 
