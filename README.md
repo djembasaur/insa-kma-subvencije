@@ -34,7 +34,7 @@ Za kalkulator na GitHub-u otvorite fajl, izaberite **Download raw file**, pa otv
 | Već sam kupio sadnice | Stavite jedan pored drugog račun, dokaz plaćanja i datum sadnje. Uporedite sva tri sa periodima koje obuhvata konkretan poziv. |
 | Već sam podneo zahtev | Sačuvajte potvrdu predaje, pratite elektronsko sanduče i pripremite dokumentaciju o sadnicama za pregled na parceli. |
 
-Ako već imate ponudu, pripremite naziv sorte i broj sadnica. Za proveru količine pre naručivanja možete nas dobiti na [064 8648 522](tel:+381648648522).
+Ako već imate ponudu, pripremite naziv sorte i broj sadnica. Za više informacija kontaktirajte nas putem telefona [064 8648 522](tel:+381648648522).
 
 ## Ko može da konkuriše?
 
@@ -153,7 +153,7 @@ Naslon je potpora za red maline, na primer stubovi, žica i ankeri. Propis predv
 
 ### Ko mi daje koji dokument?
 
-Ako vam nedostaje dokument za našu isporuku, pripremite datum ili broj računa i pozovite [064 8648 522](tel:+381648648522). Dokaz bankarskog plaćanja uzimate od banke, rezultat analize od laboratorije, a plan parcele iz katastra. Za konkretan obrazac prijave i tumačenje roka obratite se Upravi.
+Ako vam nedostaje dokument za našu isporuku, pripremite datum ili broj računa. Za više informacija kontaktirajte nas putem telefona [064 8648 522](tel:+381648648522). Dokaz bankarskog plaćanja uzimate od banke, rezultat analize od laboratorije, a plan parcele iz katastra. Za konkretan obrazac prijave i tumačenje roka obratite se Upravi.
 
 ### Kupujem uvozne sadnice od dobavljača u Srbiji. Da li mogu da konkurišem?
 
@@ -192,6 +192,6 @@ Ako sadite na 8 ari ili popunjavate postojeći zasad, potražite program koji iz
 **Pregled izvora, 6. decembar 2026.** Za navedene lokalne i pokrajinske mere otvoren poziv za kupovinu sadnica maline nije potvrđen. Za istu investiciju proverite zabranu dvostrukog finansiranja pre prijave.
 
 
-## Upit za ponudu sadnica maline
+## Dodatne informacije
 
-Za ponudu INSA KMA navedite opštinu, površinu malinjaka, planirani termin i sistem sadnje, željenu sortu i okvirni broj sadnica. Navedite i da vam je potrebna informacija o dokumentaciji koja prati konkretnu isporuku sadnica ili supstrata. O pravu na podsticaj odlučuje Uprava za agrarna plaćanja. Za ponudu pozovite [064 8648 522](tel:+381648648522).
+O pravu na podsticaj odlučuje Uprava za agrarna plaćanja. Za više informacija kontaktirajte nas putem telefona [064 8648 522](tel:+381648648522).
