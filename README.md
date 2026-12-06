@@ -2,7 +2,7 @@
 
 Planirate prvi malinjak? Za novi zasad možete tražiti da vam država vrati deo novca uloženog u sadnice. Najpre proverite da li su vaša parcela, sadnice i termin sadnje obuhvaćeni merom. Sadnice plaćate dobavljaču, a o povraćaju novca odlučuje Uprava za agrarna plaćanja posle prijave i provere zasada.
 
-**Status nacionalnog poziva · Provereno 6. decembra 2026.** U zvaničnim objavama Uprave za agrarna plaćanja nismo pronašli otvoren poziv za ovu meru. Uslovi iz pravilnika služe za planiranje, a podnošenje zahteva moguće je u roku koji odredi javni poziv. Ako kupujete sadnice sada, proverite koji će datumi kupovine, plaćanja i sadnje biti prihvatljivi pre nego što subvenciju uključite u budžet. [Najnovije objave Uprave za agrarna plaćanja](https://uap.gov.rs/)
+**Status nacionalnog poziva · Provereno 6. decembra 2026.** U zvaničnim objavama Uprave za agrarna plaćanja nismo pronašli otvoren poziv za ovu meru. Uslovi iz pravilnika služe za planiranje, a podnošenje zahteva moguće je u roku koji odredi javni poziv. Ako kupujete sadnice sada, proverite koji će datumi kupovine, plaćanja i sadnje biti prihvatljivi pre nego što subvenciju uključite u budžet.
 
 ## Ako kupujem danas, mogu li da računam na povraćaj?
 
@@ -14,16 +14,13 @@ Planirate prvi malinjak? Za novi zasad možete tražiti da vam država vrati deo
 | Kada je malinjak podignut? | Od 1. oktobra 2024. do 30. juna 2025. |
 | Kada se podnosi zahtev? | Rok određuje javni poziv. Pri proveri 6. decembra 2026. nismo pronašli otvoren nacionalni poziv za ovu meru. |
 
-[Član 11 izmena Pravilnika](https://uap.gov.rs/wp-content/uploads/2023/07/PRAVILNIK-o-izmenama-i-dopunama-Pravilnika-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodn.pdf)
+Član 11 izmena Pravilnika
 
 ## Izračunajte osnovicu i pripremite dokumenta
 
 [Kalkulator za moj malinjak](kalkulator.html) · [Kontrolna lista za štampu (PDF, jedna strana)](lista.pdf)
 
 Za kalkulator na GitHub-u otvorite fajl, izaberite **Download raw file**, pa otvorite preuzeti HTML u pregledaču. Unesite površinu, sistem sadnje, broj sadnica i cenu bez PDV-a. Rezultat pokazuje propisani raspon i moguću osnovicu kada količina odgovara. Isplata zavisi od uslova poziva.
-
-[Pozovite INSA KMA za dokumentaciju · 064 8648 522](tel:+381648648522)
-
 
 ## Odakle da krenem?
 
@@ -35,7 +32,7 @@ Za kalkulator na GitHub-u otvorite fajl, izaberite **Download raw file**, pa otv
 | Već sam kupio sadnice | Stavite jedan pored drugog račun, dokaz plaćanja i datum sadnje. Uporedite sva tri sa periodima koje obuhvata konkretan poziv. |
 | Već sam podneo zahtev | Sačuvajte potvrdu predaje, pratite elektronsko sanduče i pripremite dokumentaciju o sadnicama za pregled na parceli. |
 
-**Treba vam dokument za sadnice ili supstrat? Pozovite broj naveden na sajtu INSA KMA.** Ako tek naručujete, recite koju sortu i količinu tražite. Za već kupljenu robu pripremite broj računa ili datum isporuke da bismo pronašli odgovarajuću dokumentaciju. [Pronađite broj telefona na sajtu INSA KMA](https://www.insakma.com/)
+Ako već imate ponudu, pripremite naziv sorte i broj sadnica. Za proveru količine pre naručivanja možete nas dobiti na [064 8648 522](tel:+381648648522).
 
 ## Ko može da konkuriše?
 
@@ -45,7 +42,7 @@ Za kalkulator na GitHub-u otvorite fajl, izaberite **Download raw file**, pa otv
 - Parcela može biti u svojini podnosioca ili se koristiti po odgovarajućem overenom ugovoru o zakupu ili korišćenju. Za malinu je potreban period od najmanje **sedam godina**, računajući godinu za koju se ostvaruje pravo. Za zakup ili korišćenje proverite i ko može biti zakupodavac ili ustupilac i koji su tereti dozvoljeni. Za susvojinu ili zajedničku svojinu potrebna je overena pisana saglasnost. Za zakupljeno državno zemljište proverite investicionu saglasnost.
 - Podnosilac treba da izmiri dospele javne prihode i obaveze prema Ministarstvu po osnovu ranije podrške. Kupac i dobavljač ne smeju biti povezana lica. Ista investicija ne može biti obuhvaćena drugom prijavom ili podrškom, uz propisani izuzetak za kreditnu podršku. Raspoloživa sredstva proveravaju se prema redosledu podnošenja zahteva.
 
-Izvor za uslove · [Pravilnik, čl. 10–16 i izmene](https://uap.gov.rs/pravilnici/mere-ruralnog-razvoja/pravilnik-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodnih-zasada-vocaka-i-hmelja/)
+Izvor za uslove · Pravilnik, čl. 10–16 i izmene
 
 ## Koje sadnice i koja gustina sadnje su prihvatljive?
 
@@ -59,7 +56,7 @@ Pravilnik obuhvata standardne, standardne SA i sertifikovane sadnice nabavljene 
 
 Gustinu izračunajte tako što broj planiranih sadnica podelite površinom zasada u hektarima. Kategorija za saksije ili vreće odnosi se na način podizanja zasada. Ako je sadnica isporučena u saksiji, a zatim se sadi u zemlju, sama ambalaža pri isporuci ne određuje kategoriju zasada.
 
-Izvor za tabelu · [Prilog 2 iz izmena Pravilnika, „Službeni glasnik RS“, br. 121/25](https://uap.gov.rs/wp-content/uploads/2023/07/PRAVILNIK-o-izmenama-i-dopunama-Pravilnika-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodn.pdf)
+Izvor za tabelu · Prilog 2 iz izmena Pravilnika, „Službeni glasnik RS“, br. 121/25
 
 ## Koliko sadnica mi treba za moju površinu?
 
@@ -92,7 +89,7 @@ Za malinu pravilnik predviđa uvećanje podsticaja za nabavku sadnica od 100.000
 
 PDV, prevoz, montaža, carinske i uvozne takse, kupovina ili zakup zemljišta, sopstveni rad i polovna oprema spadaju među neprihvatljive troškove ove mere. Pravo na podsticaje za naslon, pripremu zemljišta ili odgovarajući supstrat i analizu zemljišta uslovljeno je izvršenom nabavkom sadnica iz ove mere.
 
-Izvori za obračun · [Pravilnik, čl. 3–9 i 29 sa izmenama](https://uap.gov.rs/pravilnici/mere-ruralnog-razvoja/pravilnik-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodnih-zasada-vocaka-i-hmelja/) · [Uredba za 2026. i objavljene izmene](https://uap.gov.rs/uredbe/uredba-o-raspodeli-podsticaja-u-poljoprivredi-i-ruralnom-razvoju-u-2026-godini/)
+Izvori za obračun · Pravilnik, čl. 3–9 i 29 sa izmenama · Uredba za 2026. i objavljene izmene
 
 ## Kontrolna lista pre kupovine i sadnje
 
@@ -115,7 +112,7 @@ Izvori za obračun · [Pravilnik, čl. 3–9 i 29 sa izmenama](https://uap.gov.r
 | Dokumenti o poreklu, kategoriji, sortnoj i zdravstvenoj ispravnosti | Sačuvajte dokumente za konkretnu isporuku radi provere na terenu. |
 | Analiza zemljišta, sertifikat supstrata i predračun za naslon | Pripremite prema vrsti zasada i trošku. Predračun za naslon predviđen je za slučaj kada se naslon ne postavlja u prvoj godini. |
 
-Uprava deo podataka pribavlja iz službenih evidencija. Obrazac i javni poziv pokazuju šta prilažete za svoj slučaj. Za dokumente na stranom jeziku koji se prilažu uz zahtev potreban je i prevod ovlašćenog sudskog prevodioca. [Pravilnik, čl. 18–19 i 25](https://uap.gov.rs/pravilnici/mere-ruralnog-razvoja/pravilnik-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodnih-zasada-vocaka-i-hmelja/)
+Uprava deo podataka pribavlja iz službenih evidencija. Obrazac i javni poziv pokazuju šta prilažete za svoj slučaj. Za dokumente na stranom jeziku koji se prilažu uz zahtev potreban je i prevod ovlašćenog sudskog prevodioca. Pravilnik, čl. 18–19 i 25
 
 ## Kako se podnosi zahtev?
 
@@ -124,7 +121,7 @@ Uprava deo podataka pribavlja iz službenih evidencija. Obrazac i javni poziv po
 3. Pratite obaveštenja i elektronsko sanduče. Po pozivu Uprave dopunite zahtev u dostavljenom roku. Inspekcija na terenu može proveriti zasad, naslon, poreklo i ispravnost sadnica, gustinu i procenat prijema.
 4. Po odobrenju se isplata vrši na namenski račun prijavljen u Registru. Za naslon koji se ne postavlja u prvoj godini primenjuje se poseban postupak sa zahtevom za isplatu i rokovima iz rešenja i pravilnika. Korisnik neguje i namenski koristi malinjak i predmet podsticaja sedam godina od podizanja zasada, bez otuđivanja ili ustupanja drugom licu u tom periodu.
 
-[Portal ePodsticaji](https://epodsticaji.eagrar.gov.rs/) · [Pravilnik, čl. 17–29](https://uap.gov.rs/pravilnici/mere-ruralnog-razvoja/pravilnik-o-podsticajima-za-investicije-u-fizicku-imovinu-poljoprivrednog-gazdinstva-kroz-podrsku-podizanja-visegodisnjih-proizvodnih-zasada-vocaka-i-hmelja/)
+Portal ePodsticaji · Pravilnik, čl. 17–29
 
 ## Najčešća pitanja
 
@@ -154,7 +151,7 @@ Naslon je potpora za red maline, na primer stubovi, žica i ankeri. Propis predv
 
 ### Ko mi daje koji dokument?
 
-Za dokumentaciju o sadnicama ili supstratu pozovite broj sa sajta INSA KMA. Dokaz bankarskog plaćanja uzimate od banke, rezultat analize od laboratorije, a plan parcele iz katastra. Za konkretan obrazac prijave i tumačenje roka obratite se Upravi. [Telefon INSA KMA](https://www.insakma.com/) · [Uprava za agrarna plaćanja](https://uap.gov.rs/)
+Ako vam nedostaje dokument za našu isporuku, pripremite datum ili broj računa i pozovite [064 8648 522](tel:+381648648522). Dokaz bankarskog plaćanja uzimate od banke, rezultat analize od laboratorije, a plan parcele iz katastra. Za konkretan obrazac prijave i tumačenje roka obratite se Upravi.
 
 ### Kupujem uvozne sadnice od dobavljača u Srbiji. Da li mogu da konkurišem?
 
@@ -178,7 +175,7 @@ Godina na računu sama po sebi ne rešava pitanje. Opšte pravilo predviđa potp
 
 ### Da li mogu da koristim opštinski, pokrajinski ili IPARD konkurs?
 
-Svaki program objavljuje sopstvene uslove, dokumentaciju i pravila o početku ulaganja. Proverite zvanične objave opštine, pokrajine ako je primenljivo, ili IPARD poziv. Trošak istih sadnica nemojte prijavljivati paralelno u dva postupka. Podsticaj za proizvodnju sadnog materijala namenjen je proizvođačima koji ispunjavaju uslove te posebne mere. [IPARD III javni pozivi](https://uap.gov.rs/javni-pozivi-ipard-iii/)
+Svaki program objavljuje sopstvene uslove, dokumentaciju i pravila o početku ulaganja. Proverite zvanične objave opštine, pokrajine ako je primenljivo, ili IPARD poziv. Trošak istih sadnica nemojte prijavljivati paralelno u dva postupka. Podsticaj za proizvodnju sadnog materijala namenjen je proizvođačima koji ispunjavaju uslove te posebne mere. IPARD III javni pozivi
 
 ## Imam manji ili postojeći malinjak. Gde još da proverim?
 
@@ -186,13 +183,13 @@ Ako sadite na 8 ari ili popunjavate postojeći zasad, potražite program koji iz
 
 | Gde tražiti | Područje | Šta potražiti u objavi |
 |---|---|---|
-| Zvanični sajt svoje opštine ili grada, na primer [Opština Arilje](https://arilje.org.rs/) | Opština ili grad iz poziva | U rubrici konkursa ili poljoprivrede pronađite javni poziv, rok, minimalnu površinu i uslov za mesto gazdinstva ili parcele. |
-| [Pokrajinski sekretarijat za poljoprivredu](https://psp.vojvodina.gov.rs/) | AP Vojvodina | U konkursima proverite područje ulaganja, vrstu opreme ili sadnog materijala i da li su malinari prihvatljivi korisnici. |
-| [Uprava za agrarna plaćanja – IPARD III](https://uap.gov.rs/javni-pozivi-ipard-iii/) | Srbija, prema obuhvatu konkretnog poziva | Za veće ulaganje proverite obim projekta, uslove odobrenja i kada smete početi sa kupovinom. |
+| Zvanični sajt svoje opštine ili grada, na primer Opština Arilje | Opština ili grad iz poziva | U rubrici konkursa ili poljoprivrede pronađite javni poziv, rok, minimalnu površinu i uslov za mesto gazdinstva ili parcele. |
+| Pokrajinski sekretarijat za poljoprivredu | AP Vojvodina | U konkursima proverite područje ulaganja, vrstu opreme ili sadnog materijala i da li su malinari prihvatljivi korisnici. |
+| Uprava za agrarna plaćanja – IPARD III | Srbija, prema obuhvatu konkretnog poziva | Za veće ulaganje proverite obim projekta, uslove odobrenja i kada smete početi sa kupovinom. |
 
 **Pregled izvora, 6. decembar 2026.** Za navedene lokalne i pokrajinske mere otvoren poziv za kupovinu sadnica maline nije potvrđen. Za istu investiciju proverite zabranu dvostrukog finansiranja pre prijave.
 
 
 ## Upit za ponudu sadnica maline
 
-Za ponudu INSA KMA navedite opštinu, površinu malinjaka, planirani termin i sistem sadnje, željenu sortu i okvirni broj sadnica. Navedite i da vam je potrebna informacija o dokumentaciji koja prati konkretnu isporuku sadnica ili supstrata. O pravu na podsticaj odlučuje Uprava za agrarna plaćanja. [INSA KMA](https://www.insakma.com/)
+Za ponudu INSA KMA navedite opštinu, površinu malinjaka, planirani termin i sistem sadnje, željenu sortu i okvirni broj sadnica. Navedite i da vam je potrebna informacija o dokumentaciji koja prati konkretnu isporuku sadnica ili supstrata. O pravu na podsticaj odlučuje Uprava za agrarna plaćanja. Za ponudu pozovite [064 8648 522](tel:+381648648522).
