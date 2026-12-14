@@ -1,0 +1,49 @@
+ Editorial šema (template) za tvoju bazu znanja o subvencijama za malinu
+Ovo je „standard” koji koristiš za svaku stranicu (nacionalno, IPARD, opština, pokrajina). Cilj: konzistentnost, SEO i praktična upotreba.
+
+2.1. Obavezna struktura stranice (H1–H3)
+H1: Naziv subvencije + „malina” + godina/program (npr. „IPARD III – malina: sadnice i supstrat”)
+
+H2-1: Šta je i kome je namenjeno
+
+3–5 rečenica: šta finansira, kome je relevantno
+H2-2: Koliki je povraćaj / intenzitet pomoći
+
+procenti + uslovi za uvećanje
+H2-3: Minimalni/maksimalni iznosi i pragovi
+
+pragovi koji odlučuju da li ima smisla
+H2-4: Uslovi prihvatljivosti (korisnik, parcela, dobavljač, kultura)
+
+bullet lista, bez „priče”
+H2-5: Prihvatljivi troškovi (tačno nabrojati)
+
+sadnice, supstrat, usluge… (samo ono što imate u podacima)
+H2-6: Neprihvatljivi troškovi (top 10)
+
+PDV, sopstveni rad, kompenzacije…
+H2-7: Dokumentacija (checklista)
+
+„pre prijave” i „za isplatu” odvojeno
+H2-8: Koraci (timeline)
+
+1) priprema 2) prijava 3) realizacija 4) kontrola 5) isplata
+H2-9: Najčešće greške / rizici
+
+5–10 najčešćih
+H2-10: FAQ (15–25 pitanja)
+
+kratko, jasno, bez kontradikcija
+H2-11: Kalkulator / brza provera
+
+podobnost + dokumenta + upozorenja (ne „obećanje iznosa”)
+2.2. Standard „kutije” (UI blokovi) koje ponavljaš svuda
+„Da li ima smisla za mene?” (3 pitanja)
+„Dokumenta koja najčešće nedostaju”
+„Ne kupuj pre nego što…” (za IPARD obavezno)
+„Preuzmi checklistu (PDF)” (lead magnet)
+„Uporedi: IPARD vs nacionalno” (internal link)
+2.3. Pravila pisanja (da baza bude autoritativna)
+Svaka „tvrda” tvrdnja (procenat, prag, obavezni dokument) mora imati oslonac u pravilniku/pozivu (u internom radu: link/citat).
+Ne obećavati iznose; uvek pisati „zavisi od javnog poziva i prihvatljivosti troškova”.
+Uvek odvojiti: uslovi za odobrenje projekta vs uslovi za isplatu (IPARD to posebno razlikuje).
